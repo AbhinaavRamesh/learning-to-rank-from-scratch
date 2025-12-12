@@ -35,12 +35,18 @@ data/
 *.csv
 *.zip
 *.dat
+ml-100k/
 
 # Model files
 models/
 *.pkl
 *.model
 *.bin
+
+# Generated outputs
+*.png
+*.jpg
+*.jpeg
 
 # IDE
 .vscode/
