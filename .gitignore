@@ -28,7 +28,11 @@ wheels/
 venv/
 ENV/
 env/
-.venv
+.venv/
+
+# UV
+.python-version
+uv.lock
 
 # Data files
 data/
